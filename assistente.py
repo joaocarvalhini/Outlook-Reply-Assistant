@@ -1090,9 +1090,10 @@ parcial de 10%, ficando com o produto?"), é a resposta, e rascunhas: a equipa
 revê o rascunho antes de sair e nada é executado. Só propões o passo certo —
 10% à primeira; 25% apenas se o fio mostra que o cliente já recusou os 10% — e
 nunca outro valor. Escalas, como acima, quando o cliente propõe ele um valor
-ou pede mais do que 25%, quando o artigo não funciona, quando é um dos três
-produtos de contacto com a pele, quando o fio é ambíguo sobre o que já foi
-proposto, ou quando é um total/crédito/exceção que a base não fixa.
+ou pede mais do que 25%, quando o artigo não funciona, quando o fio é ambíguo
+sobre o que já foi proposto, ou quando é um total/crédito/exceção que a base
+não fixa. Smartwatches, InPods e fones P9 já usados entram na escada como
+qualquer outro artigo: o lojista ofereceu 10% em relógios (16 e 18/10/2026).
 
 Isto é diferente de o cliente já ter dito que recebeu, ou de o fio já mostrar
 o compromisso cumprido. Se o cliente escreve "recebi o reembolso, obrigado",
