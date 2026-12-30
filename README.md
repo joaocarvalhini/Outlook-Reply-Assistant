@@ -1,5 +1,8 @@
 # Assistente de rascunhos — tripat3s
 
+> Cópia pública do projeto. Os nomes de clientes, contactos, números de encomenda,
+> o número de MB Way e as percentagens de reembolso são de exemplo.
+
 Lê a caixa de apoio ao cliente, decide o que fazer com cada email novo e deixa um
 **rascunho encadeado** na pasta Rascunhos. Nunca envia nada — a aplicação não tem
 sequer permissão para isso.
